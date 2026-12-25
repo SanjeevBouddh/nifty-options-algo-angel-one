@@ -9,6 +9,8 @@ Research for a rule-based Nifty 50 options algo on Angel One SmartAPI, to be pap
 - Limiting entries to 9:25-13:00 kept most of that profit with 40% fewer trades.
 - For option buying the edge is thin: an ATM option moved 0.54 points per Nifty point and lost about 2-3 points an hour with 8-14 days to expiry.
 
-## Still to be added
+## What is here
 
-The data (Nifty candles, option strike candles, India VIX), trade logs, analysis scripts and the full reference document are packaged in `nifty-options-algo-angel-one.zip` and have not been uploaded yet.
+This repository holds the summary of findings only. The data and analysis scripts are not published.
+
+For working code, see [angel-one](https://github.com/SanjeevBouddh/angel-one), a separate paper-trading engine with risk limits, a backtest and tests. It trades a different rule set, so the numbers above are not its results.
